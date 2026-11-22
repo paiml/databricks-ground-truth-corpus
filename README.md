@@ -241,3 +241,7 @@ See [CATALOG.md](CATALOG.md) for complete analysis of all 250 repositories.
 ## License
 
 Apache 2.0 - See LICENSE file
+
+<!-- FUNNEL-001 footer: replace databricks-ground-truth-corpus with the repo name -->
+---
+📚 **Learn this hands-on:** [Pragmatic AI Labs courses on Coursera](https://www.coursera.org/partners/pragmatic-ai-labs?utm_source=github&utm_medium=readme&utm_campaign=funnel_2026q4&utm_content=databricks-ground-truth-corpus) · ✉ [Free newsletter](https://ds500.paiml.com/mailing?utm_source=github&utm_medium=readme&utm_campaign=funnel_2026q4&utm_content=databricks-ground-truth-corpus)
